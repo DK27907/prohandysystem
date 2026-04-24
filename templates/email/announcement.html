@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{subject} - {site_name}</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f7;
+        }
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px 40px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 600;
+        }
+        .header p {
+            margin: 10px 0 0;
+            opacity: 0.9;
+            font-size: 16px;
+        }
+        .content {
+            padding: 40px;
+            background: white;
+        }
+        .greeting {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 20px;
+        }
+        .message-box {
+            background: #f8fafc;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #667eea;
+        }
+        .message-box p {
+            margin: 0 0 15px;
+            color: #4a5568;
+        }
+        .message-box p:last-child {
+            margin-bottom: 0;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            margin: 20px 0;
+            transition: transform 0.3s ease;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102,126,234,0.3);
+        }
+        .footer {
+            background: #f8fafc;
+            padding: 30px 40px;
+            text-align: center;
+            color: #718096;
+            font-size: 14px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .social-links {
+            margin: 20px 0;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            color: #718096;
+        }
+        .social-links a:hover {
+            color: #667eea;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+        @media only screen and (max-width: 600px) {
+            .container {
+                margin: 10px;
+                border-radius: 8px;
+            }
+            .header, .content, .footer {
+                padding: 20px;
+            }
+            .header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>{site_name}</h1>
+            <p>{site_tagline}</p>
+        </div>
+        
+        <div class="content">
+            <span class="badge">Announcement</span>
+            
+            <div class="greeting">Hello {first_name},</div>
+            
+            <div class="message-box">
+                {content}
+            </div>
+            
+            <p style="text-align: center;">
+                <a href="{site_url}" class="button">Visit Our Platform</a>
+            </p>
+            
+            <p style="color: #718096; font-size: 14px; text-align: center; margin-top: 30px;">
+                <i class="fas fa-star"></i>
+                Thank you for being part of our community!
+            </p>
+        </div>
+        
+        <div class="footer">
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a> |
+                <a href="#">LinkedIn</a> |
+                <a href="#">Instagram</a>
+            </div>
+            <p>
+                &copy; {year} {site_name}. All rights reserved.<br>
+                <small>This email was sent to {email} because you're a member of our platform.</small>
+            </p>
+            <p>
+                <a href="{site_url}/unsubscribe.php?email={email}&token={unsubscribe_token}">Unsubscribe</a> |
+                <a href="{site_url}/privacy.php">Privacy Policy</a> |
+                <a href="{site_url}/terms.php">Terms of Service</a> |
+                <a href="{site_url}/contact.php">Contact Support</a>
+            </p>
+            <p style="font-size: 12px; color: #a0aec0; margin-top: 20px;">
+                {site_address}
+            </p>
+        </div>
+    </div>
+</body>
+</html>

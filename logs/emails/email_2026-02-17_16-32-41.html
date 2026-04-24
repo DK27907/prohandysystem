@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='UTF-8'>
+    <title>Email Log</title>
+</head>
+<body>
+    <h2>Email Log</h2>
+    <p><strong>Date:</strong> 2026-02-17 16:32:41</p>
+    <p><strong>To:</strong> dominicdommy48@gmail.com</p>
+    <p><strong>Subject:</strong> 🔐 Your Verification Code - ProHandyman</p>
+    <p><strong>Attachments:</strong> None</p>
+    <hr>
+    
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset='UTF-8'>
+        <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+        <title>Email Verification</title>
+        <style>
+            body {
+                font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+                background: linear-gradient(145deg, #f3f4f6 0%, #e5e7eb 100%);
+                margin: 0;
+                padding: 0;
+                line-height: 1.6;
+            }
+            .container {
+                max-width: 600px;
+                margin: 30px auto;
+                background: white;
+                border-radius: 30px;
+                overflow: hidden;
+                box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.3);
+                animation: slideIn 0.5s ease-out;
+            }
+            @keyframes slideIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(30px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            .header {
+                background: linear-gradient(145deg, #667eea 0%, #764ba2 100%);
+                padding: 40px 30px;
+                text-align: center;
+                position: relative;
+                overflow: hidden;
+            }
+            .header::before {
+                content: '';
+                position: absolute;
+                top: -50%;
+                right: -50%;
+                width: 200%;
+                height: 200%;
+                background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+                animation: rotate 20s linear infinite;
+            }
+            @keyframes rotate {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+            .header h1 {
+                color: white;
+                margin: 0;
+                font-size: 32px;
+                font-weight: 600;
+                position: relative;
+                z-index: 1;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            }
+            .header p {
+                color: rgba(255,255,255,0.9);
+                margin: 10px 0 0;
+                font-size: 16px;
+                position: relative;
+                z-index: 1;
+            }
+            .content {
+                padding: 40px 30px;
+                background: white;
+            }
+            .greeting {
+                font-size: 18px;
+                color: #1f2937;
+                margin-bottom: 20px;
+            }
+            .otp-container {
+                background: linear-gradient(145deg, #f0f9ff 0%, #e6f0fa 100%);
+                border-radius: 20px;
+                padding: 30px;
+                margin: 30px 0;
+                text-align: center;
+                border: 2px dashed #667eea;
+                position: relative;
+                overflow: hidden;
+            }
+            .otp-container::before {
+                content: '✓';
+                position: absolute;
+                top: -20px;
+                right: -20px;
+                width: 80px;
+                height: 80px;
+                background: #667eea20;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 40px;
+                color: #667eea30;
+            }
+            .otp-label {
+                color: #4b5563;
+                font-size: 14px;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                margin-bottom: 15px;
+            }
+            .otp-code {
+                font-size: 52px;
+                font-weight: 700;
+                letter-spacing: 12px;
+                color: #1f2937;
+                margin: 20px 0;
+                font-family: 'Courier New', monospace;
+                text-shadow: 2px 2px 4px rgba(102, 126, 234, 0.2);
+            }
+            .timer-box {
+                background: white;
+                border-radius: 50px;
+                padding: 15px 25px;
+                display: inline-block;
+                margin: 20px 0;
+                box-shadow: 0 5px 15px rgba(102, 126, 234, 0.1);
+            }
+            .timer-box i {
+                color: #667eea;
+                margin-right: 10px;
+            }
+            .timer-box span {
+                color: #1f2937;
+                font-weight: 600;
+            }
+            .info-box {
+                background: #f3f4f6;
+                border-radius: 15px;
+                padding: 20px;
+                margin: 25px 0;
+                border-left: 4px solid #667eea;
+            }
+            .info-box p {
+                margin: 0;
+                color: #4b5563;
+                font-size: 14px;
+            }
+            .info-box i {
+                color: #667eea;
+                margin-right: 8px;
+            }
+            .btn {
+                display: inline-block;
+                padding: 14px 35px;
+                background: linear-gradient(145deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                text-decoration: none;
+                border-radius: 50px;
+                font-weight: 600;
+                font-size: 16px;
+                margin-top: 25px;
+                transition: all 0.3s ease;
+                box-shadow: 0 10px 20px -5px rgba(102, 126, 234, 0.4);
+            }
+            .btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 15px 25px -5px rgba(102, 126, 234, 0.5);
+            }
+            .footer {
+                background: #f9fafb;
+                padding: 30px;
+                text-align: center;
+                border-top: 1px solid #e5e7eb;
+            }
+            .footer p {
+                color: #6b7280;
+                font-size: 14px;
+                margin: 5px 0;
+            }
+            .social-proof {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+                margin-top: 20px;
+                padding-top: 20px;
+                border-top: 1px solid #e5e7eb;
+            }
+            .social-proof i {
+                color: #9ca3af;
+                font-size: 20px;
+                transition: color 0.3s;
+            }
+            .social-proof i:hover {
+                color: #667eea;
+            }
+        </style>
+    </head>
+    <body>
+        <div class='container'>
+            <div class='header'>
+                <h1>📧 Email Verification</h1>
+                <p>Secure your account with ProHandyman</p>
+            </div>
+            
+            <div class='content'>
+                <div class='greeting'>
+                    <strong>Hello John,</strong>
+                    <p style='margin-top: 10px; color: #4b5563;'>Welcome to ProHandyman! To complete your registration, please use the verification code below:</p>
+                </div>
+                
+                <div class='otp-container'>
+                    <div class='otp-label'>Verification Code</div>
+                    <div class='otp-code'>924092</div>
+                    
+                    <div class='timer-box'>
+                        <i class='fas fa-hourglass-half'></i>
+                        <span>Valid for 10 minutes</span>
+                    </div>
+                </div>
+                
+                <div class='info-box'>
+                    <p>
+                        <i class='fas fa-lightbulb'></i>
+                        <strong>Tip:</strong> This code will expire in 10 minutes for your security. 
+                        If you didn't request this verification, please ignore this email.
+                    </p>
+                </div>
+                
+                <div style='text-align: center;'>
+                    <a href='http://localhost/handyman_platform/public/verify-otp.php' class='btn'>
+                        <i class='fas fa-check-circle' style='margin-right: 8px;'></i>
+                        Verify Email Address
+                    </a>
+                </div>
+                
+                <div style='margin-top: 30px; padding: 20px; background: #f3f4f6; border-radius: 15px;'>
+                    <p style='margin: 0; color: #4b5563; font-size: 14px;'>
+                        <i class='fas fa-shield-alt' style='color: #667eea; margin-right: 8px;'></i>
+                        For your security, never share this code with anyone. Our team will never ask for your verification code.
+                    </p>
+                </div>
+            </div>
+            
+            <div class='footer'>
+                <p>© 2026 ProHandyman. All rights reserved.</p>
+                <p style='font-size: 12px;'>This is an automated message, please do not reply to this email.</p>
+                
+                <div class='social-proof'>
+                    <i class='fab fa-google'></i>
+                    <i class='fab fa-facebook-f'></i>
+                    <i class='fab fa-twitter'></i>
+                    <i class='fab fa-linkedin-in'></i>
+                </div>
+            </div>
+        </div>
+    </body>
+    </html>
+    
+</body>
+</html>
